@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Phynex Prediction Hub — premium sports analysis and editorial insights.">
+<title>PHYNEX | Prediction Hub</title>
+<style>
+:root{--bg:#07090e;--surface:#10151f;--surface2:#151d2a;--gold:#d9b45b;--gold2:#f2d88e;--blue:#4c9de8;--white:#f7f5ef;--muted:#9aa4b4;--line:#293243}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.container{width:min(1160px,91%);margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(7,9,14,.91);backdrop-filter:blur(16px);border-bottom:1px solid rgba(217,180,91,.18)}
+.nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.logo{display:flex;align-items:center;gap:11px;font-weight:900;letter-spacing:.13em;font-size:14px}.crest{height:39px;width:39px;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold);font-family:Georgia,serif;font-size:23px;transform:rotate(45deg);border-radius:8px}.crest span{transform:rotate(-45deg)}
+.logo small{display:block;color:var(--gold);font-size:9px;letter-spacing:.28em;margin-top:2px}
+nav{display:flex;align-items:center;gap:27px;color:#c5cad3;font-size:13px}nav a:hover{color:var(--gold2)}
+.nav-cta,.button{display:inline-flex;align-items:center;justify-content:center;padding:11px 18px;border:1px solid var(--gold);color:#17130a;background:linear-gradient(135deg,var(--gold2),var(--gold));font-size:12px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;border-radius:3px}
+.menu{display:none;background:none;border:1px solid var(--line);color:white;padding:9px 12px}
+.hero{min-height:650px;display:flex;align-items:center;position:relative;overflow:hidden;background:radial-gradient(ellipse at 76% 45%,rgba(44,94,143,.26),transparent 36%),linear-gradient(115deg,#080a10 12%,#0b111b 65%,#101a29)}
+.hero:before{content:"PH";position:absolute;right:3%;top:4%;font:clamp(220px,35vw,480px)/1 Georgia,serif;color:rgba(217,180,91,.035);letter-spacing:-.1em;pointer-events:none}
+.hero:after{content:"";position:absolute;inset:22px;border:1px solid rgba(217,180,91,.12);pointer-events:none}
+.hero-inner{position:relative;z-index:1;padding:100px 0 86px;max-width:800px}
+.eyebrow{color:var(--gold);font-size:10px;font-weight:900;letter-spacing:.32em;text-transform:uppercase;display:flex;align-items:center;gap:12px}.eyebrow:before{content:"";width:34px;height:1px;background:var(--gold)}
+h1{font:500 clamp(48px,8vw,88px)/.98 Georgia,"Times New Roman",serif;letter-spacing:-.045em;margin:24px 0}
+h1 em{font-style:normal;color:var(--gold2)}.hero-copy{max-width:610px;color:#b7c0ce;font-size:17px}
+.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:32px}.button.outline{background:transparent;color:var(--white);border-color:#526078}
+.hero-foot{margin-top:58px;padding-top:18px;border-top:1px solid #303a4a;display:flex;gap:35px;flex-wrap:wrap;color:#8f9bad;font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+.hero-foot strong{color:var(--gold2);font-size:14px;display:block;letter-spacing:.03em}
+section{padding:86px 0}.section-top{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:30px}
+.overline{color:var(--gold);font-size:10px;font-weight:900;letter-spacing:.3em;text-transform:uppercase}
+h2{font:500 clamp(34px,5vw,49px)/1.1 Georgia,serif;margin:9px 0 0;letter-spacing:-.025em}
+.section-top p{max-width:470px;color:var(--muted);font-size:14px;margin:0}
+.analysis-grid{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:16px}
+.article{min-height:290px;position:relative;padding:25px;background:linear-gradient(150deg,#151f2d,#0d121b);border:1px solid #2b3545;display:flex;flex-direction:column;justify-content:space-between;transition:.25s}
+.article:hover{transform:translateY(-4px);border-color:var(--gold)}
+.article.featured{background:linear-gradient(145deg,#182b41,#101723 70%);border-color:#6d5b36}
+.article-number{font:italic 40px Georgia;color:rgba(217,180,91,.45)}
+.article-tag{font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:900}
+.article h3{font:500 25px/1.15 Georgia,serif;margin:13px 0 9px}
+.article p{font-size:13px;color:#aab4c3;margin:0}.article-foot{font-size:10px;color:#738096;letter-spacing:.12em;text-transform:uppercase;margin-top:25px}
+.dark-band{background:#0b1018;border-top:1px solid #1e2938;border-bottom:1px solid #1e2938}
+.sports-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.sport{padding:25px;border:1px solid #2b3545;background:#0e1520;min-height:180px}
+.sport-icon{color:var(--gold);font-size:22px}.sport h3{font:500 23px Georgia,serif;margin:12px 0 7px}.sport p{font-size:13px;color:var(--muted);margin:0}
+.principles{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#2b3545;border:1px solid #2b3545;margin-top:30px}
+.principle{background:#0c111a;padding:25px}.principle b{display:block;color:var(--gold2);font:500 21px Georgia,serif;margin-bottom:8px}.principle p{color:var(--muted);font-size:13px;margin:0}
+.join{padding:38px;background:linear-gradient(110deg,#18263a,#111722);border:1px solid #665633;display:flex;justify-content:space-between;align-items:center;gap:25px}
+.join h2{font-size:36px}.join p{color:#aab5c5;max-width:600px;font-size:14px}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.contact-card{padding:26px;background:var(--surface);border:1px solid var(--line)}.contact-card h3{font:500 25px Georgia,serif;margin:0 0 10px}.contact-card p{color:var(--muted);font-size:13px}
+footer{padding:26px 0;border-top:1px solid #202a39;color:#78869a;font-size:11px;letter-spacing:.04em}
+.disclaimer{font-size:11px;color:#7d8a9d;margin-top:24px}
+@media(max-width:800px){nav{display:none;position:absolute;top:78px;left:0;right:0;background:#080b11;padding:20px 5%;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.nav.open nav{display:flex}.menu{display:block}.analysis-grid{grid-template-columns:1fr 1fr}.article.featured{grid-column:span 2}.section-top{align-items:flex-start;flex-direction:column}.hero{min-height:590px}.hero-foot{gap:20px}}
+@media(max-width:560px){section{padding:65px 0}.analysis-grid,.sports-grid,.principles,.contact-grid{grid-template-columns:1fr}.article.featured{grid-column:auto}.join{align-items:flex-start;flex-direction:column;padding:27px}.join h2{font-size:30px}.hero-inner{padding:75px 0}.hero-foot{display:grid;grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<header><div class="container nav" id="nav">
+<a class="logo" href="#home"><span class="crest"><span>P</span></span><span>PHYNEX<small>PREDICTION HUB</small></span></a>
+<button class="menu" id="menu">MENU</button>
+<nav><a href="#home">Home</a><a href="#analysis">Analysis</a><a href="#sports">Sports</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<a class="nav-cta" href="#contact">Get in touch</a>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="container hero-inner">
+<div class="eyebrow">The game, considered</div>
+<h1>BEYOND THE<br><em>FINAL SCORE.</em></h1>
+<p class="hero-copy">A refined destination for football insight, match previews and sports education. Explore the details behind the performance, the tactics and the moments that shape the game.</p>
+<div class="hero-actions"><a class="button" href="#analysis">Explore insights&nbsp; ↗</a><a class="button outline" href="#about">Our philosophy</a></div>
+<div class="hero-foot"><div><strong>01</strong> Thoughtful analysis</div><div><strong>02</strong> Multiple sports</div><div><strong>03</strong> Clear perspective</div></div>
+</div></section>
+
+<section id="analysis"><div class="container">
+<div class="section-top"><div><div class="overline">The editorial desk</div><h2>Featured insights</h2></div><p>Original sports commentary built around context, performance and a deeper understanding of the game.</p></div>
+<div class="analysis-grid">
+<article class="article featured"><div><div class="article-number">01</div><div class="article-tag">Football · Team form</div><h3>The story behind a team's recent form</h3><p>Look beyond the results: review opponent strength, performance trends, chance creation and defensive consistency.</p></div><div class="article-foot">Sample editorial · Replace with your article</div></article>
+<article class="article"><div><div class="article-number">02</div><div class="article-tag">Tactics · Match study</div><h3>Reading the midfield battle</h3><p>Understand pressing, transitions, space and the decisions that shape possession.</p></div><div class="article-foot">Sample editorial</div></article>
+<article class="article"><div><div class="article-number">03</div><div class="article-tag">Match preview</div><h3>What matters before kick-off</h3><p>Assess team news, playing styles, schedule demands and recent performances using reliable sources.</p></div><div class="article-foot">Sample editorial</div></article>
+</div>
+<p class="disclaimer">These are illustrative editorial examples, not live forecasts, current match advice or verified news.</p>
+</div></section>
+
+<section class="dark-band" id="sports"><div class="container">
+<div class="section-top"><div><div class="overline">A wider perspective</div><h2>Explore the sports world</h2></div><p>More than scores. Learn the rules, strategies, statistics and stories that make every sport compelling.</p></div>
+<div class="sports-grid">
+<div class="sport"><div class="sport-icon">⚽</div><h3>Football</h3><p>Team form, tactical breakdowns, match reviews and player development.</p></div>
+<div class="sport"><div class="sport-icon">🏀</div><h3>Basketball</h3><p>Game reviews, player roles, defensive systems and team performance.</p></div>
+<div class="sport"><div class="sport-icon">🎾</div><h3>Tennis & more</h3><p>Performance analysis, competition explainers and sports stories.</p></div>
+</div></div></section>
+
+<section id="about"><div class="container">
+<div class="overline">The Phynex standard</div><h2>Insight with integrity.</h2>
+<div class="principles">
+<div class="principle"><b>Context first</b><p>We explain the factors behind performances instead of making promises or guarantees.</p></div>
+<div class="principle"><b>Respect the game</b><p>We value fair discussion, credible sources and a learning mindset.</p></div>
+<div class="principle"><b>Clear purpose</b><p>Our content is for sports information, education and community conversation.</p></div>
+</div>
+<p class="disclaimer">Phynex Prediction Hub is an informational sports-analysis concept. It does not provide betting, gambling, odds or wagering services.</p>
+</div></section>
+
+<section><div class="container"><div class="join">
+<div><div class="overline">Stay in the conversation</div><h2>Follow the game<br>with a sharper view.</h2><p>Get in touch with Phynex for editorial questions, feedback and collaboration enquiries.</p></div>
+<a class="button" href="#contact">Contact Phynex&nbsp; ↗</a>
+</div></div></section>
+
+<section id="contact"><div class="container">
+<div class="section-top"><div><div class="overline">Start a conversation</div><h2>Contact</h2></div><p>We welcome questions, feedback and ideas for future sports coverage.</p></div>
+<div class="contact-grid">
+<div class="contact-card"><h3>Reach the team</h3><p>Add your official business email and WhatsApp contact here before publishing.</p><a class="button outline" href="mailto:hello@example.com?subject=Phynex%20enquiry">Email Phynex</a></div>
+<div class="contact-card"><h3>Phynex Prediction Hub</h3><p>Independent sports commentary<br>Ghana</p><p class="disclaimer">The email shown is a placeholder. Replace it with an address you control.</p></div>
+</div></div></section>
+</main>
+<footer><div class="container">© <span id="year"></span> PHYNEX PREDICTION HUB · ALL RIGHTS RESERVED. <span style="display:block;margin-top:6px">Sports information and education only. No betting or gambling services.</span></div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('menu').addEventListener('click',()=>document.getElementById('nav').classList.toggle('open'));
+document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));
+</script>
+</body></html>
